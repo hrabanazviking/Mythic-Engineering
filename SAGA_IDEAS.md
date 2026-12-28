@@ -101,3 +101,14 @@ Default branch `main` at [`069bcaf0c513`](https://github.com/hrabanazviking/Myth
 1. PLATFORMS.md All Platforms: add a source-format validator taxonomy distinguishing Markdown, frontmatter, and YAML configuration checks, so package checks can be selected without guessing from platform name; validate example rows against their documented formats.
 2. PLATFORMS.md All Platforms: maintain a capability field for development-time versus reusable runtime instruction loading, making it easier to discover platforms with project instructions but no independent slash invocation; check two representative table rows with different loading mechanisms.
 3. PLATFORMS.md navigation: add a separate compact checklist of platform-specific package locations to compare the documented table against the tree on each release, flagging missing package manifests without executing installer code; check a mock manifest inventory missing one expected file.
+
+## 2026-12-28
+
+Default branch `main` at [`913864c35339`](https://github.com/hrabanazviking/Mythic-Engineering/tree/913864c35339daf164b5c5260e5cb23d512130b5); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation/skills; pinned actual text reviewed.
+
+1. PLATFORMS.md Publishing: include a static release-manifest verification checklist that matches actual package revision, destination and declared version before upload, avoiding confusing a local source edit with a published skill; validate two fictional release artifacts.
+2. PLATFORMS.md Composability Notes: document deterministic conflict resolution for shared versus project-level instruction files and a visible ambiguity diagnostic when equally scoped skills conflict; evaluate fictional conflicting and non-conflicting instructions.
+
+Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
