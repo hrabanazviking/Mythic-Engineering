@@ -112,3 +112,15 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation
 2. PLATFORMS.md Composability Notes: document deterministic conflict resolution for shared versus project-level instruction files and a visible ambiguity diagnostic when equally scoped skills conflict; evaluate fictional conflicting and non-conflicting instructions.
 
 Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`2b5468f563bc`](https://github.com/hrabanazviking/Mythic-Engineering/tree/2b5468f563bc765904e905d88754cdb70fee5df1); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code methodology: practical_mythic_engineering_step_by_step.md.
+
+1. practical_mythic_engineering_step_by_step.md MD Protocol in Full Depth: add a distinction between historical evidence and currently valid acceptance gates when a dependency changes; check a fictional old passing test with a newly changed interface.
+2. practical_mythic_engineering_step_by_step.md Advanced Play: Scaling and Edge Cases: illustrate one intentionally serialized dependency and one independently parallel task, with a shared-input consistency check; inspect a two-worker dependency example.
+3. practical_mythic_engineering_step_by_step.md Hands-On Techniques: include a decision record for preserving a known-good behavior while replacing an internal implementation, using independent input/output acceptance checks; verify a toy API migration.
+
+Limitations: Static source review only; no tests executed or code changed.
