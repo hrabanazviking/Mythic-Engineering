@@ -124,3 +124,23 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code meth
 3. practical_mythic_engineering_step_by_step.md Hands-On Techniques: include a decision record for preserving a known-good behavior while replacing an internal implementation, using independent input/output acceptance checks; verify a toy API migration.
 
 Limitations: Static source review only; no tests executed or code changed.
+
+
+## 2026-12-30
+
+Default branch `main` at [`b56968d29175`](https://github.com/hrabanazviking/Mythic-Engineering/tree/b56968d291750680e800d25fa263c2596c1db2c2); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static review: .github/workflows/publish-skill.yml, aider-skill/package.json; cumulative SAGA_IDEAS.md reviewed.
+
+1. **.github/workflows/publish-skill.yml publish matrix** — Add a pre-publication pack-content verification step with declared required file set and no registry writes.
+   - Payoff: An incomplete skill package fails before release upload.
+   - Check: Mock package inventory missing CONVENTIONS.md.
+2. **.github/workflows/publish-skill.yml release published workflow** — Record per-package publication outcome and distinguish already-published exact version from other rejected uploads.
+   - Payoff: Operators can assess partially published matrix without guessing.
+   - Check: Fixture already-published matching version, new successful version and rejected upload.
+3. **aider-skill/package.json publishConfig/files** — Add a package-content manifest check that confirms intended entry points and excludes unrelated project documents.
+   - Payoff: Release payload matches declared skill package boundaries.
+   - Check: Compare synthetic npm pack manifest against allowlist.
+
+Coverage note: Release tooling and package metadata only; no publish or tests performed.
+
