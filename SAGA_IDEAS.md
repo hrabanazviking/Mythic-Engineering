@@ -144,3 +144,25 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static
 
 Coverage note: Release tooling and package metadata only; no publish or tests performed.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`4a362585fdff`](https://github.com/hrabanazviking/Mythic-Engineering/tree/4a362585fdff5e96054351ea5ac8834bf1f3069a); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **.github/workflows/publish-skill.yml release workflow** — Add separate dry-run workflow with no package write permission
+   - Payoff: Maintainers can check release preparation without publishing
+   - Check: Verify synthetic dry-run event never reaches publish
+2. **.github/workflows/publish-skill.yml matrix** — Pin explicit supported build tool version and record it in job summary
+   - Payoff: Helps reproduce package assembly across runner updates
+   - Check: Compare recorded node/npm versions on two mocked runs
+3. **aider-skill/package.json repository.directory** — Cross-check package metadata directory against publishing matrix item
+   - Payoff: Prevents copied metadata pointing to unrelated skill
+   - Check: Use matching and intentionally mismatched package fixtures
+4. **.github/workflows/publish-skill.yml strategy** — Provide an aggregate job receipt summarizing selected package count and incomplete matrix jobs rather than treating any one success as release success
+   - Payoff: Operator can distinguish complete from partial matrix publication
+   - Check: Mock one failed job among successful jobs
+
+Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
