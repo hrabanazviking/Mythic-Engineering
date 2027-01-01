@@ -166,3 +166,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Mock one failed job among successful jobs
 
 Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`277d36dbe58a`](https://github.com/hrabanazviking/Mythic-Engineering/tree/277d36dbe58ad4083a0d0c7db2861208715de4ca); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **PLATFORMS.md Publishing / .github/workflows/publish-skill.yml** — Package release tag consistency: Add a preflight checking an explicitly documented release-version policy against package versions, allowing intentional package-specific versions by manifest.
+   - Payoff: Makes source tag and package version relationships explicit.
+   - Check: Offline tag/manifest matching and approved unequal versions..
+2. **PLATFORMS.md All Platforms** — Adapter compatibility update checklist: Record native rule-format revision separately from package release version.
+   - Payoff: Maintainers know when syntax compatibility changes without methodology changes.
+   - Check: Two fictional versions with same format and changed content..
+3. **.github/workflows/publish-skill.yml setup-node** — Dependency acquisition receipt: Record package registry target and scope in non-secret build receipt with source revision.
+   - Payoff: Makes artifact provenance easier to audit.
+   - Check: Mock different registry/scope metadata, no publish..
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
